@@ -1,0 +1,26 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/0hudzv4gj3s2s.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$4"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+13:I[27201,["$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"py-10 text-center","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=https://blopa.github.io/my-body-is-a-tempo/en/"}],["$","h1",null,{"className":"text-2xl font-bold","children":"My Body Is a Tempo"}],["$","p",null,{"className":"mt-4","children":"The game has its own page now. Taking you there..."}],["$","p",null,{"className":"mt-4","children":["$","a",null,{"className":"link link-primary","href":"https://blopa.github.io/my-body-is-a-tempo/en/","children":"Play it here"}]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$9"}}]]
+2:[["children",{"s":"resume-game","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":["fonts","translations.json"]},"h":65584,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":131152,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#3f51b5","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#212121","media":"(prefers-color-scheme: dark)"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"My Body Is a Tempo | pablo.gg"}],["$","meta","1",{"name":"description","content":"Yet another developer personal blog"}],["$","meta","2",{"name":"application-name","content":"pablo.gg"}],["$","link","3",{"rel":"author","href":"https://pablo.gg"}],["$","meta","4",{"name":"author","content":"Pablo Montenegro"}],["$","link","5",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","6",{"name":"creator","content":"Pablo Montenegro"}],["$","meta","7",{"name":"robots","content":"noindex, follow"}],["$","link","8",{"rel":"canonical","href":"https://blopa.github.io/my-body-is-a-tempo/en/"}],["$","link","9",{"rel":"icon","href":"/icon.png?icon.1fusteghhz-dp.png","sizes":"512x512","type":"image/png"}],["$","link","10",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.352qxvdybyjsd.png","sizes":"180x180","type":"image/png"}],["$","$L13","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$9"}},"a":"$@15","u":"$@16","b":"GqBZtKvqWVXzhH0F0eYN8"}
+d:null
+16:true
+9:300
+9:C
+15:0
+7:"$undefined"
+14:"$undefined"
+e:"$undefined"
